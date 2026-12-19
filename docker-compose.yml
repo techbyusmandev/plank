@@ -3,8 +3,8 @@ services:
     image: postgres:16-alpine
     restart: unless-stopped
     environment:
-      POSTGRES_USER: plank
-      POSTGRES_PASSWORD: plank
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: admin  
       POSTGRES_DB: plank
     ports:
       - "5432:5432"
